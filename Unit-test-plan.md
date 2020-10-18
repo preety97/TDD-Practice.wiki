@@ -97,7 +97,7 @@
 - it should return null if both arrays are empty
 - it should return [4, -9, 7, 0] if arr1 is [4, 7] and [-9, 0]
 - it should return ["Ben", "Gwen", "Max", "Fourarms"] if arr1 is ["Ben", "Max"] and ["Gwen", "Fourarms"]
-- it should return [4, "Ben", "Gwem", 0] if arr1 is [4, "Gwen"] and ["Ben", 0]
+- it should return [4, "Ben", "Gwen", 0] if arr1 is [4, "Gwen"] and ["Ben", 0]
 - it should return [4, 7] if arr1 is [4, 7] and []
 - it should return [4, 7] if arr1 is [] and [4, 7]
 - it should return [1, 'a', 2, 3] if arr1 is [1, 2, 3] and arr2 is ['a']
