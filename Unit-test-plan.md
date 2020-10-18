@@ -4,6 +4,7 @@
 ### Describe sum 
 
 * it should return 6 when adding 3 and 3
+* it should return -6 when adding -3 and -3
 * it should return 3 when adding 6 and -3
 * it should return 0 when adding 0 and 0
 * it should return 9.8 when adding 6 and 3.8
