@@ -20,16 +20,16 @@
 
 * it should return 1 when comparing 1 and 2
 * it should return -4 when comparing -4 and -1
-* it should return -5 when comparing -5 and 5
-* it should return 0 when comparing 0 and 5
+* it should return -5 when comparing 5 and -5
+* it should return 0 when comparing 5 and 0
 * it should return 5 when comparing 5 and 5
 
 ### Describe max
  
 * it should return 2 when comparing 1 and 2
 * it should return -1 when comparing -4 and -1
-* it should return 5 when comparing -5 and 5
-* it should return 4 when comparing 0 and 4
+* it should return 5 when comparing 5 and -5
+* it should return 4 when comparing 4 and 0
 * it should return 5 when comparing 5 and 5
 
 ### Describe head
@@ -100,6 +100,7 @@
 - it should return [4, "Ben", "Gwem", 0] if arr1 is [4, "Gwen"] and ["Ben", 0]
 - it should return [4, 7] if arr1 is [4, 7] and []
 - it should return [4, 7] if arr1 is [] and [4, 7]
+- it should return [1, 'a', 2, 3] if arr1 is [1, 2, 3] and arr2 is ['a']
 
 
 ***
