@@ -87,7 +87,7 @@
 - it should return null if array is empty
 - it should return 10 if array is [10, 5, 1]
 - it should return 2 if array is [2, 2, 1]
-- it should return 3 if array is [-2, 5, 3]
+- it should return 5 if array is [-2, 5, 3]
 - it should return -1 if array is [-1, -3, -2]
 - it should return 1 is array is [1]
 - it should return error if array is ["ten", "nine"]
