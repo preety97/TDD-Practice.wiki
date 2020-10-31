@@ -61,7 +61,6 @@
 - it should return 6 if array is [-2, 5, 3]
 - it should return -6 if array is [-1, -3, -2]
 - it should return 1 is array is [1]
-- it should return 0tennine if array is ["ten","nine"]
 
 ### Describe average
 
@@ -70,7 +69,6 @@
 - it should return 2 if array is [-2, 5, 3]
 - it should return -1 if array is [-1, -3, -2]
 - it should return 1 is array is [1]
-- it should return 0tennine if array is ["ten","nine"]
 
 ### Describe smallest
 
@@ -80,7 +78,6 @@
 - it should return -2 if array is [-2, 5, 3]
 - it should return -3 if array is [-1, -3, -2]
 - it should return 1 is array is [1]
-- should return 0tennine if array is ["ten","nine"]
 
 ### Describe largest
 
@@ -90,7 +87,6 @@
 - it should return 5 if array is [-2, 5, 3]
 - it should return -1 if array is [-1, -3, -2]
 - it should return 1 is array is [1]
-- should return 0tennine if array is ["ten","nine"]
 
 ### Describe merge
 
